@@ -1,0 +1,1 @@
+787bfa34d3bcfb63689daa7ea1cfc804002f713b7380921304e034e139976b0e  GeminiWindowsTray-v2.0.0-win-x64.zip
